@@ -22,18 +22,6 @@ Dokumentin versionumero 0.1
 
 Kertoa PetCapsulen toimintamalli mahdollisista käyttäjistä ja profiloida heitä. 
 
-Kuka on toimittaja, yhteistiedot ?
-Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
-Aikataulu
-
-Mitä alustavasti tullaan tekemään ja milloin ?
-Kannattaa viedä osaksi projektisuunnitelmaa ?
-Etappi	Alkaa	Loppuu		
-Profiiliasiakastapaamiset	1.2.2017	12.2.2017		P3
-Sidosryhmä tapaaminen	13.2.2017			P4
-Esi-katselmointi	25.2.2017			P1
-Vaatimusmäärittely luovutetaan	28.2.2017	12.2.2017		P1
-
 
 # **Asiakasprofiilit (Customer Profiles)**
 * Asiakas 1, Jarmo Martikainen, 29, IT-insinööri, Jyväskylä, kotosin Pohjois-Savosta.
