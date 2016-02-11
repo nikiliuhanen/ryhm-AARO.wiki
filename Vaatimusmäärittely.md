@@ -10,7 +10,7 @@ Esimerkkejä! korvatkaa
 
 [Jarmon asiakasprofiilin](https://www.lucidchart.com/publicSegments/view/5e32624a-dbd5-4d02-8ab0-6c33d9d8d0a0/image.jpeg) 
   
-[Simon asiakasprofiilin](https://www.lucidchart.com/publicSegments/view/0599aca5-cbbd-41dc-8550-b7635817df62/image.jpeg)
+[Simon asiakasprofiilin](https://www.lucidchart.com/publicSegments/view/bb3fb383-641f-426a-86e1-3fcd3ef960c0/image.jpeg)
 Linkki asiakasprofiiliin 2
 Linkki asiakasprofiiliin 3
 
