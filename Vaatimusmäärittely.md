@@ -2,8 +2,8 @@
 
 Esimerkkejä! korvatkaa
 
-* Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-* Asiakas 2, Simo Selin, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land
+* Asiakas 1, Jarmo Martikainen, 29, IT-insinööri, Jyväskylä, kotosin Pohjois-Savosta (Devaaja Brick'n'Click -yrityksessä)
+* Asiakas 2, Simo Selin, 81, Eläkeläinen, Thaimaa, kotoisin hervannasta (Viettää eläkepäiviään "kissojen" kanssa thaimaassa)
 * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
 * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
 
