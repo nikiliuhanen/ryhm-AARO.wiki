@@ -2,7 +2,7 @@
 * Asiakas 1, Jarmo Martikainen, 29, IT-insinööri, Jyväskylä, kotosin Pohjois-Savosta.
 * Asiakas 2, Simo Selin, 81, Eläkeläinen, Thaimaa, kotoisin Hervannasta.
 * Asiakas 3, Martta Åhlgren, 31, Ura-nainen, Espoo, kotoisin Espoosta.
-* Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
+
 
 ## Jarmo Martikainen
 [Jarmon Use case](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)  
