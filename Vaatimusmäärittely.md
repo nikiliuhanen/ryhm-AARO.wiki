@@ -13,7 +13,7 @@
 [Simon asiakasprofiiliin](https://www.lucidchart.com/publicSegments/view/bb3fb383-641f-426a-86e1-3fcd3ef960c0/image.jpeg)
 
 ## Martta Åhlgren 
-[Martan Use Case]
+[Martan Use Case]  
 [Martan asiakasprofiiliin] (https://www.lucidchart.com/publicSegments/view/86095791-a48d-4a0f-b4bd-38e1b08e4056/image.jpeg)  
 
 
