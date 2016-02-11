@@ -1,7 +1,4 @@
 ## # **Asiakasprofiilit (Customer Profiles)**
-
-Esimerkkejä! korvatkaa
-
 * Asiakas 1, Jarmo Martikainen, 29, IT-insinööri, Jyväskylä, kotosin Pohjois-Savosta.
 * Asiakas 2, Simo Selin, 81, Eläkeläinen, Thaimaa, kotoisin Hervannasta.
 * Asiakas 3, Martta Åhlgren, 31, Ura-nainen, Espoo, kotoisin Espoosta.
@@ -17,10 +14,8 @@ Esimerkkejä! korvatkaa
 
 ## Martta Åhlgren 
 [Martan asiakasprofiilin] (https://www.lucidchart.com/publicSegments/view/86095791-a48d-4a0f-b4bd-38e1b08e4056/image.jpeg)  
- 
 [Martan Use Case]
-Linkki asiakasprofiiliin 2
-Linkki asiakasprofiiliin 3
+
   
 
 
