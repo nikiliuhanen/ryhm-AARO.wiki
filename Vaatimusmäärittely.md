@@ -8,7 +8,7 @@
 [Jarmon Use case](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)  
 [Jarmon asiakasprofiiliin](https://www.lucidchart.com/publicSegments/view/5e32624a-dbd5-4d02-8ab0-6c33d9d8d0a0/image.jpeg)
    
-![Jarmo](https://camo.githubusercontent.com/77bfbfb5f4c61b3f9718c849288db6a39c9cfeed/68747470733a2f2f6f70656e636c69706172742e6f72672f696d6167652f33303070782f7376675f746f5f706e672f3231393434352f596f756e672e706e6726646973706f736974696f6e3d6174746163686d656e74)
+
 ## Simo Selin
 [Simon Use Case](https://www.lucidchart.com/publicSegments/view/f5434c25-43a6-4698-822e-e8f76485a37b/image.jpeg)  
 [Simon asiakasprofiiliin](https://www.lucidchart.com/publicSegments/view/bb3fb383-641f-426a-86e1-3fcd3ef960c0/image.jpeg)
@@ -16,8 +16,6 @@
 ## Martta Åhlgren 
 [Martan Use Case](https://www.lucidchart.com/publicSegments/view/17253f6d-6057-4d46-b173-dcb9120461c8/image.jpeg)  
 [Martan asiakasprofiiliin] (https://www.lucidchart.com/publicSegments/view/86095791-a48d-4a0f-b4bd-38e1b08e4056/image.jpeg)  
-
-![Martta](https://openclipart.org/image/90px/svg_to_png/181752/womanmoney.png)
 
 
   
