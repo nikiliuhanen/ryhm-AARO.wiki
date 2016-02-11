@@ -8,9 +8,9 @@ Dokumentin versionumero 0.1
 
 ### Oikeudet:
 
-**Nicolas Liuhanen**
-**Aaro Lyytinen**
-**Santtu Boman**
+**Nicolas Liuhanen**  
+**Aaro Lyytinen**  
+**Santtu Boman**  
 
 ### Sisältö:
 
