@@ -8,6 +8,8 @@ Esimerkkejä! korvatkaa
 * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
 
 
+[Jarmon User case](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg) 
+  
 [Jarmon asiakasprofiilin](https://www.lucidchart.com/publicSegments/view/5e32624a-dbd5-4d02-8ab0-6c33d9d8d0a0/image.jpeg) 
   
 [Simon Use Case](https://www.lucidchart.com/publicSegments/view/f5434c25-43a6-4698-822e-e8f76485a37b/image.jpeg)
@@ -17,7 +19,7 @@ Esimerkkejä! korvatkaa
 Linkki asiakasprofiiliin 2
 Linkki asiakasprofiiliin 3
   
-[Jarmon User case](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)
- 
+
+
 
 
