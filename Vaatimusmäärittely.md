@@ -1,23 +1,23 @@
-PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
+# PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
 
 Dokumentin versionumero 0.1
 
-Materiaalin luokittelu:
+### Materiaalin luokittelu:
 
-Julkinen
+ Julkinen
 
-Oikeudet:
+### Oikeudet:
 
-Nicolas Liuhanen
-Aaro Lyytinen
-Santtu Boman
+**Nicolas Liuhanen**
+**Aaro Lyytinen**
+**Santtu Boman**
 
-Sisältö:
+### Sisältö:
 
 
-Sisällysluettelo ?
+### Sisällysluettelo ?
 
-Johdatus
+### Johdatus
 
 
 Kertoa PetCapsulen toimintamalli mahdollisista käyttäjistä ja profiloida heitä. 
