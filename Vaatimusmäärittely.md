@@ -1,4 +1,4 @@
-# ### **Asiakasprofiilit (Customer Profiles)**
+# **Asiakasprofiilit (Customer Profiles)**
 * Asiakas 1, Jarmo Martikainen, 29, IT-insinööri, Jyväskylä, kotosin Pohjois-Savosta.
 * Asiakas 2, Simo Selin, 81, Eläkeläinen, Thaimaa, kotoisin Hervannasta.
 * Asiakas 3, Martta Åhlgren, 31, Ura-nainen, Espoo, kotoisin Espoosta.
