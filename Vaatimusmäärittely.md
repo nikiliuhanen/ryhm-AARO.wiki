@@ -2,9 +2,9 @@
 
 Esimerkkejä! korvatkaa
 
-* Asiakas 1, Jarmo Martikainen, 29, IT-insinööri, Jyväskylä, kotosin Pohjois-Savosta (Devaaja Brick'n'Click -yrityksessä)
-* Asiakas 2, Simo Selin, 81, Eläkeläinen, Thaimaa, kotoisin hervannasta (Viettää eläkepäiviään "kissojen" kanssa thaimaassa)
-* Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
+* Asiakas 1, Jarmo Martikainen, 29, IT-insinööri, Jyväskylä, kotosin Pohjois-Savosta.
+* Asiakas 2, Simo Selin, 81, Eläkeläinen, Thaimaa, kotoisin Hervannasta.
+* Asiakas 3, Martta Åhlgren, 31, Ura-nainen, Espoo, kotoisin Espoosta.
 * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
 
 
@@ -13,5 +13,8 @@ Esimerkkejä! korvatkaa
 [Simon asiakasprofiilin](https://www.lucidchart.com/publicSegments/view/bb3fb383-641f-426a-86e1-3fcd3ef960c0/image.jpeg)
 Linkki asiakasprofiiliin 2
 Linkki asiakasprofiiliin 3
+  
+[Jarmon User case](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)
+ 
 
 
