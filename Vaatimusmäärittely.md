@@ -17,6 +17,8 @@
 [Martan Use Case](https://www.lucidchart.com/publicSegments/view/17253f6d-6057-4d46-b173-dcb9120461c8/image.jpeg)  
 [Martan asiakasprofiiliin] (https://www.lucidchart.com/publicSegments/view/86095791-a48d-4a0f-b4bd-38e1b08e4056/image.jpeg)  
 
+![Martta](https://openclipart.org/image/90px/svg_to_png/181752/womanmoney.png)
+
 
   
 
