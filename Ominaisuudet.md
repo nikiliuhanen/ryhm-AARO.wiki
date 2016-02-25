@@ -11,7 +11,7 @@ Asennetaan PetCapsuleen "pieni tykki" joka ampuu hiiren (kissalle) joka on narun
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-[Use Case 1 Martta Åhlgren](https://www.lucidchart.com/publicSegments/view/17253f6d-6057-4d46-b173-dcb9120461c8/image.jpeg)
+[Use Case 1]
 
 
 
