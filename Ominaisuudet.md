@@ -1,27 +1,23 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Videopuhelu-leikittäminen
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: Nicolas Liuhanen
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Asennetaan PetCapsuleen "pieni tykki" joka ampuu hiiren (kissalle) joka on narun päässä. Videopuhelu-sovelluksessa on napit jolla voi ampua hiiren liikkeelle , ja kelata sen takaisin. Sitä voisi myös mahdollisesti suunnata eri kohtaan.
 
 ### Käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
+[Use Case 1 Martta Åhlgren](https://www.lucidchart.com/publicSegments/view/17253f6d-6057-4d46-b173-dcb9120461c8/image.jpeg)
+
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
-
+Käyttäjänä näen videopuhelun kautta kuinka lemmikkini voi. Leikittimen avulla voin aktivoida ja viihdyttää lemmikkiäni! 
 ### Käyttöliittymänäkymä/mock
 
 ![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
