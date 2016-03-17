@@ -23,11 +23,9 @@ Käyttäjänä näen videopuhelun kautta kuinka lemmikkini voi. Leikittimen avul
 ![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
 
 ### Toinen Mock Up ja prototyyppi
-![](http://imgur.com/11FvyTx)
-![](http://imgur.com/iZPSt1U)
-![](http://imgur.com/2HcBB4u)
-![](http://imgur.com/o13D2eB)
-[123](http://imgur.com/o13D2eB)
+[Toinen mockup](http://imgur.com/a/xAesl)
+
+
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
