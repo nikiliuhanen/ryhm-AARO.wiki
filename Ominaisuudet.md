@@ -27,6 +27,7 @@ Käyttäjänä näen videopuhelun kautta kuinka lemmikkini voi. Leikittimen avul
 ![](http://imgur.com/iZPSt1U)
 ![](http://imgur.com/2HcBB4u)
 ![](http://imgur.com/o13D2eB)
+[123](http://imgur.com/o13D2eB)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
