@@ -23,7 +23,8 @@ Käyttäjänä näen videopuhelun kautta kuinka lemmikkini voi. Leikittimen avul
 ![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
 
 ### Toinen Mock Up ja prototyyppi
-![](https://ninjamock.com/s/GK11S)
+![Käyttöliittymä](http://imgur.com/a/xAesl)
+
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
