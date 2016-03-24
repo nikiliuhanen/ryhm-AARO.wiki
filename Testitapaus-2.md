@@ -8,13 +8,13 @@
 
 * versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
 * versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 24.03.2016 - Nikiman - testitapaus luotu
+* versio 0.1 - 24.03.2016 - ArpeMan - testitapaus luotu
 
 ### Testin kuvaus
 
-Tarkistetaan Ohjelman käyttöönotto.  
+Tarkistetaan ohjelman käyttöönotto.  
 Tarkista, että sovellus aukeaa moitteettomasti alle 5 sekunnissa kun palvelun kuormitus on alle 80%
-Tarkista, että  
+Tarkista, että toiset ohjelmat eivät vaikutu sovelluksen käynnistyessä.
 
 ### Testin tavoite
 
@@ -23,8 +23,8 @@ Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi sovelluksen aukeam
 ### Linkit
 
   * Vaatimus: [REQID10202]() Asiakkaan sovelluksen käynnistys saa kestää normaalisti korkeintaan (5) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Käyttötapaus: [UC00001]()
+  * Ominaisuus: [KÄYTTÖÖNOTTO]()
 
 ### Alkutilanne (Pre-state): 
 
