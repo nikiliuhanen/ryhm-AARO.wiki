@@ -12,44 +12,46 @@
 
 ### Testin kuvaus
 
-Tarkistetaan Ohjelman käyttöönotto.
-esim: Tarkista että sovellus aukeaa moitteettomasti alle 5 sekunnissa kun palvelun kuormitus on alle 80%  
+Tarkistetaan Ohjelman käyttöönotto.  
+Tarkista, että sovellus aukeaa moitteettomasti alle 5 sekunnissa kun palvelun kuormitus on alle 80%
+Tarkista, että  
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi sovelluksen aukeamiseen. Sovelluksen käynnistyminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Vaatimus: [REQID10202]() Asiakkaan sovelluksen käynnistys saa kestää normaalisti korkeintaan (5) sekuntia   
   * Käyttötapaus: [UC12345]()
   * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, sovellus asennettu, ajanmittaus mahdollista
 
 ### Testiaskeleet (Test Steps)
 
 esim
 Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
  1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+ 2. Mittaa sovelluksen käynnistymiseen kuluva aika
+ 3. Sulje sovellus
 
 ### Huomioitava testin aikana
 
 esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
+ * *Huomioi:* esim. Käynnistyksen aikana näyttö ei välky
  * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* esim. Sovelluksen logo ilmestyy näytölle välittömästi (alle 1s)
+ * *Huomioi:* esim. Sovellus ei vaikuta muihin tärkeiden ohjelmien toimintaan 
 
 ### Testin lopputilanne (End-State)
 
 esim.
- - Jokainen kirjaantuminen onnistui
+ - Jokainen käynnistys onnistui
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Kirjaantumiseen kului aikaa =< 5 sekuntia
+FAIL Kirjaantumiseen kului aikaa  > 5 sekuntia
