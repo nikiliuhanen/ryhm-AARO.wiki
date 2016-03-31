@@ -41,8 +41,6 @@ Sulje sovellus
 
 ### Huomioitava testin aikana
 
-esim
-
 * Huomioi: Käynnistyksen aikana näyttö ei välky
 * Huomioi: Näytön kirkkaus on säädetty vähintään yli 60%
 * Huomioi: Sovellus ei vaikuta muihin tärkeiden ohjelmien toimintaan
