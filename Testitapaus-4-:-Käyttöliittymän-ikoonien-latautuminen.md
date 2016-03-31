@@ -1,10 +1,5 @@
-Testitapaus 4 : Käyttöliittymän ikoonien latautuminen
-Aggoh edited this page 17 minutes ago · 2 revisions
-Pages 7
-
-   
-    Testitapaus 4 : Käyttöliittymän ikoonien latautuminen
-    Vaatimusmäärittely
+## Testitapaus 4 : Käyttöliittymän ikoonien latautuminen
+## Vaatimusmäärittely
 
 Add a custom sidebar
 Clone this wiki locally
