@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Sovelluksen käyttöön otto ja rekistöröityminen.
+Sovelluksen käyttöön otto ja rekistöröityminen. Pääkäyttäjä on ostanut laitteen ja ottaa sen itse käyttöön. Käyttäjällä käytettävissa älypuhelin, joka tukee android- tai IOS-käyttölittymää, tai tietokone(Windows tai Linux)
 
 ### Käyttötapaukset (Use Cases)
 
