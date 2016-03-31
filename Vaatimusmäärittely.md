@@ -2,37 +2,25 @@
 
 Dokumentin versionumero 0.1
 
-### Materiaalin luokittelu:
-
- Julkinen
-
 ### Oikeudet:
 
 **Nicolas Liuhanen**  
 **Aaro Lyytinen**  
 **Santtu Boman**  
 
-### Sisältö:
-
-
-### Sisällysluettelo ?
-
 ### Johdatus
 
-
 Kertoa PetCapsulen toimintamalli mahdollisista käyttäjistä ja profiloida heitä. 
-
 
 # **Asiakasprofiilit (Customer Profiles)**
 * Asiakas 1, Jarmo Martikainen, 29, IT-insinööri, Jyväskylä, kotosin Pohjois-Savosta.
 * Asiakas 2, Simo Selin, 81, Eläkeläinen, Thaimaa, kotoisin Hervannasta.
 * Asiakas 3, Martta Åhlgren, 31, Ura-nainen, Espoo, kotoisin Espoosta.
 
-
 ## Jarmo Martikainen  
 [Jarmon Use case](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)  
 [Jarmon asiakasprofiiliin](https://www.lucidchart.com/publicSegments/view/5e32624a-dbd5-4d02-8ab0-6c33d9d8d0a0/image.jpeg)
-   
+
 
 ## Simo Selin
 [Simon Use Case](https://www.lucidchart.com/publicSegments/view/f5434c25-43a6-4698-822e-e8f76485a37b/image.jpeg)  
