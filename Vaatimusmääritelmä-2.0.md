@@ -66,7 +66,6 @@ Sisällysluettelo ?
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
-
 ### Sidosryhmät (Stakeholders)
 
 * https://en.wikipedia.org/wiki/Stakeholder_analysis
@@ -87,7 +86,6 @@ Sidosryhmät (esimerkkejä)
 
 Tunnistetut asiakasprofiilit 
 
-
 # **Asiakasprofiilit (Customer Profiles)**
 
 * Asiakas 1, Jarmo Martikainen, 29, IT-insinööri, Jyväskylä, kotosin Pohjois-Savosta.
@@ -97,7 +95,6 @@ Tunnistetut asiakasprofiilit
 ## Jarmo Martikainen  
 [Jarmon Use case](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)  
 [Jarmon asiakasprofiiliin](https://www.lucidchart.com/publicSegments/view/5e32624a-dbd5-4d02-8ab0-6c33d9d8d0a0/image.jpeg)
-
 
 ## Simo Selin
 [Simon Use Case](https://www.lucidchart.com/publicSegments/view/f5434c25-43a6-4698-822e-e8f76485a37b/image.jpeg)  
@@ -114,29 +111,20 @@ Tunnistetut asiakasprofiilit
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
-![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
-
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
-
-
 ## Palvelun osa-aluejako (Service Domain areas)
 
 Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+ 
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
-
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
+  * Työpöytäversio, joka toimii windows- ja linuxympäristöissä
+  * Mobiiliversio, joka toimii android- ja IOS-käyttöliittymissä    
 
 ohjelmiston osa-alueita/lohkoja?
 
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
+  * Hallintapaneeli 
+  * Tietokanta-palvelut 
+  * Käyttöliittymät 
+  * Autentikointi 
   * Laskutus ?
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
@@ -167,6 +155,8 @@ ohjelmiston osa-alueita/lohkoja?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 ### Ominaisuus 1
+
+
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/ominaisuuskuvaus.md)
 
