@@ -9,13 +9,13 @@ Sovelluksen käyttöön otto ja rekistöröityminen.
 
 ### Käyttötapaukset (Use Cases)
 
-* [Use Case 1](https://ninjamock.com/s/GK11S)
+* [Jarmon Use case](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)  
 
 ### Alustavat käyttäjätarinat (User Storys)
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://ninjamock.com/s/GK11S)
+* [Käyttöliittymä](https://ninjamock.com/s/GK11S)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
