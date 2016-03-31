@@ -190,7 +190,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Rekisteröityminen](https://ninjamock.com/Designer/Workplace/2890895/Page1)
 
 ### Käyttötapaus 2
 
