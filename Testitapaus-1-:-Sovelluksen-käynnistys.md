@@ -47,7 +47,6 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 ### Testin lopputilanne (End-State)
 
-esim.
  - Jokainen käynnistys onnistui
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
