@@ -11,7 +11,9 @@ Sovelluksen käyttöön otto ja rekistöröityminen.
 
 * [Jarmon Use case](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)  
 
-### Alustavat käyttäjätarinat (User Storys)
+### Alustavat käyttäjätarinat (User Storys)  
+
+* [User Story](https://www.lucidchart.com/publicSegments/view/5e32624a-dbd5-4d02-8ab0-6c33d9d8d0a0/image.jpeg)
 
 ### Käyttöliittymänäkymä/mock
 
