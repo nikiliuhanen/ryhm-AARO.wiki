@@ -55,8 +55,11 @@ Sovelluksen käyttöön otto ja rekistöröityminen. Pääkäyttäjä on ostanut
 * Sovellus suositeltu käytettäväksi 7-vuotiaista ylöspäin
 
 ### Testauksessa huomioitavaa:
+* [Testitapaus 1 : Käyttöönotto](https://github.com/nikiliuhanen/ryhm-AARO/wiki/Testitapaus-1-:-Sovelluksen-k%C3%A4ynnistys)  
+* [Testitapaus 2 : Rekisteröinti ](https://github.com/nikiliuhanen/ryhm-AARO/wiki/Testitapaus-2-:-Rekister%C3%B6ityminen-&-Ensikirjautuminen)
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+
 
 
 
