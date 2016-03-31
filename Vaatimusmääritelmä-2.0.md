@@ -154,22 +154,21 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1 : Käyttöliittymä
+### Ominaisuus 1 : Rekisteröityminen
 
-* [Linkki ominaisuuskuvaukseen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/ominaisuuskuvaus.md)
+* [Linkki ominaisuuskuvaukseen]([Rekisteröityminen](https://ninjamock.com/s/GK11S))
 
-  * Käyttölittymä, jossa ikonit ja toimivat ohjelmat
+  * Rekisteröinti
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
 ### Ominaisuus 2 : Videopuhelu
 
-  * [Linkki ominaisuuskuvaukseen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/ominaisuuskuvaus.md)
+  * [Linkki ominaisuuskuvaukseen](https://ninjamock.com/s/V1J4S)
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
+  * Videopuhelu
+  * Ominaisuuteen liittyvät vaatimukset ?  
   * Testauksessa huomioitavaa
 
 ### Ominaisuus 3 : Videopuhelu leikittäminen  
@@ -190,7 +189,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://ninjamock.com/Designer/Workplace/2890895/Page1)
+   * [Rekisteröityminen](https://ninjamock.com/s/GK11S)
 
 ### Käyttötapaus 2
 
