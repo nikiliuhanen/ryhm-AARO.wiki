@@ -156,7 +156,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Ominaisuus 1 : Rekisteröityminen
 
-* [Linkki ominaisuuskuvaukseen]([Rekisteröityminen](https://ninjamock.com/s/GK11S))
+* [Linkki ominaisuuskuvaukseen](https://ninjamock.com/s/GK11S)
 
   * Rekisteröinti
   * Ominaisuuteen liittyvät vaatimukset ?
