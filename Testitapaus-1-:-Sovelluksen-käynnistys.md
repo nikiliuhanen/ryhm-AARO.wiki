@@ -40,10 +40,10 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 ### Huomioitava testin aikana
 
- * *Huomioi:* esim. Käynnistyksen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Sovelluksen logo ilmestyy näytölle välittömästi (alle 1s)
- * *Huomioi:* esim. Sovellus ei vaikuta muihin tärkeiden ohjelmien toimintaan 
+ * *Huomioi:* Käynnistyksen aikana näyttö ei välky
+ * *Huomioi:* Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
+ * *Huomioi:* Sovelluksen logo ilmestyy näytölle välittömästi (alle 1s)
+ * *Huomioi:* Sovellus ei vaikuta muihin tärkeiden ohjelmien toimintaan 
 
 ### Testin lopputilanne (End-State)
 
