@@ -32,7 +32,7 @@ esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, sovellus asennet
 
 ### Testiaskeleet (Test Steps)
 
-esim
+
 Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
  1. Aseta palvelun kuormitus
  2. Mittaa sovelluksen käynnistymiseen kuluva aika
@@ -40,7 +40,6 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 ### Huomioitava testin aikana
 
-esim
  * *Huomioi:* esim. Käynnistyksen aikana näyttö ei välky
  * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
  * *Huomioi:* esim. Sovelluksen logo ilmestyy näytölle välittömästi (alle 1s)
