@@ -41,13 +41,10 @@ Avataan sovellus, siirrytään rekisteröityminen kohtaan.
 
 * Rekisteröityminen tarkistaa tiedot mahdollisiksi (esim syntymäaika)
 
-
 ### Testin lopputilanne (End-State)
 
 - Rekisteröityminen onnistui
 - Kirjautuminen aikamääreeseen (5s) mennessä onnistui
-
- 
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 PASS Rekisteröinti onnistui
