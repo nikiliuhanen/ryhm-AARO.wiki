@@ -154,9 +154,16 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Ominaisuus 1 : Käyttöliittymä
 
+* [Linkki ominaisuuskuvaukseen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/ominaisuuskuvaus.md)
 
+  * Käyttölittymä, jossa ikonit ja toimivat ohjelmat
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
+### Ominaisuus 2 : Videopuhelu
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/ominaisuuskuvaus.md)
 
@@ -165,24 +172,9 @@ ohjelmiston osa-alueita/lohkoja?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 2
+### Ominaisuus 3 : Videopuhelu leikittäminen  
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/ominaisuuskuvaus.md)
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 3
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 4
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
