@@ -55,5 +55,5 @@ esim.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 4 sekuntia
+PASS Kirjaantumiseen kului aikaa =< 4 sekuntia  
 FAIL Kirjaantumiseen kului aikaa  > 4 sekuntia
