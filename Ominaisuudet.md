@@ -9,11 +9,6 @@ Asennetaan PetCapsuleen "pieni tykki" joka ampuu hiiren (kissalle) joka on narun
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-[Use Case 1]
-
-
 
 ### Alustavat käyttäjätarinat (User Storys)
 
@@ -24,8 +19,6 @@ Käyttäjänä näen videopuhelun kautta kuinka lemmikkini voi. Leikittimen avul
 
 ### Toinen Mock Up ja prototyyppi
 [Toinen mockup](http://imgur.com/a/xAesl)
-
-
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
