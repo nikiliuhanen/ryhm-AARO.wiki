@@ -17,29 +17,20 @@ Käyttäjänä näen videopuhelun kautta kuinka lemmikkini voi. Leikittimen avul
 
 ![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
 
-### Toinen Mock Up ja prototyyppi
-[Toinen mockup](http://imgur.com/a/xAesl)
-
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä näkee jatkuvasti ruudulla videpuhelun antamaa kuvaa, jonka avulla voi leikittää eläintä
+* Vauhti, jolla lelu ammutaan, on säädettävissä
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Yhteys palvelimeen  < 10s
 
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
 ### Aikataulu/Roadmap
