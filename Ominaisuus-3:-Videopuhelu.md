@@ -9,11 +9,15 @@ Videopuhelu-palvelun käyttöönotto sovelluksessa, Videopuhelun soittaminen. Vi
 Asiakkaan pitää aktivoida videopuhelu-ominaisuus palvelussa. Tätä varten asiakas on luonut käyttäjän [Palvelun käyttöönotossa] (https://github.com/nikiliuhanen/ryhm-AARO/wiki/Ominaisuus-1-:-K%C3%A4ytt%C3%B6%C3%B6notto)
 ### Käyttötapaukset (Use Cases)
 
-* [Martan Use case](https://www.lucidchart.com/publicSegments/view/17253f6d-6057-4d46-b173-dcb9120461c8/image.jpeg)  
+* [Use Case 1](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-3-Videopuhelun-k%C3%A4ytt%C3%B6%C3%B6notto)
+* [Use Case 2](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-3.1-Videopuhelun-k%C3%A4ytt%C3%B6)
+* [Use Case 3](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-3.2-Videopuhelun-ongelmatilaanteet)
 
 ### Alustavat käyttäjätarinat (User Storys)
-
-* [User story] (https://www.lucidchart.com/publicSegments/view/86095791-a48d-4a0f-b4bd-38e1b08e4056/image.jpeg)
+* "Asiakkaana Haluan helpon tavan nähdä ja interaktivoida lemmikkini kanssa!"
+* "Käyttäjänä arvostan nopeaa rekisteröitymistä ja kirjautumisen täytyy olla helppoa"
+* "Helpdeskin pitää olla nopeasti tavoitettavissa ja sen pitää pystyä ohjeistamaan tietämätöntäkin käyttäjää"
+* "Virkani puolesta arvostan yksityisyyttäni ja toivon vakaata salattua yhteyttä."
 
 ### Käyttöliittymänäkymä/mock
 
