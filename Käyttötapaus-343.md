@@ -19,7 +19,7 @@ Yleiskuvaus	Videopuhelu-palvelun käyttäminen
  * Täytyy olla rekisteröitynyt PetCapsuleen
  * Täytyy olla kirjautuneena palveluun
  * Videopuhelu vaatii vakaan nettiyhteyden
- * 
+ 
  
 ### Käyttötapauksen kuvaus
 
