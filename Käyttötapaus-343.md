@@ -1,6 +1,6 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. Videopuhelun käyttö
+## KÄYTTÖTAPAUKSEN NIMI esim. Tarvittavat tiedot videopuhelua varten.
 
-Yleiskuvaus	Videopuhelu-palvelun käyttäminen 
+Yleiskuvaus	Tarvittavien tietojen/asioiden käyttöönotto videopuhelua varten.
 ## Kuva
 
 ![](https://www.lucidchart.com/publicSegments/view/a213de9f-d78f-41a7-8806-22ff50719de7/image.jpeg)
@@ -8,7 +8,7 @@ Yleiskuvaus	Videopuhelu-palvelun käyttäminen
 ###Laatija	
   * Niki Liuhanen
   * 7.4.2016 / 1.0 
-  * Videopuhelun käyttöprosessi
+  * Videopuhelun käyttöönotto
   
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
@@ -25,21 +25,15 @@ Yleiskuvaus	Videopuhelu-palvelun käyttäminen
 
  * 1 Käynnistää PetCapsule-sovelluksen
  * 2 Kirjautuu tunnuksellaan sovellukseen
- * 3 Avaa Videopuhelun PetCapsule-sovelluksesta
- * 4 Videopuhelu muodostaa yhteyden kotona olevaan PetCapsule-yksikköön
- * 5 Käyttäjä sulkee Videopuhelun sovelluksesta
+ 
 
 ### Poikkeukset
-   * A1 antaa käyttäjälle tiedon mikäli Videopuhelun yhdistämisessä on ongelma.
+   * A1 antaa käyttäjälle tiedon mikäli kirjautumisessa on ongelma.
 		
 ### Lopputulos	
-Lopputuloksena on onnistunut yhteys lemmikkiin ja sen interaktivoiminen videopuhelun kautta.
-Vaatimukset:
-v1: Videopuhelun muodostamisessa ei saa kestää yli 15sek. 
-v2: 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
+Laitteet ja käyttäjä on nyt videopuhelun vaatimusten tasalla ja on valmis videopuhelua varten.
+v1: PetCapsule sovelluksen käynnistämisessä ei saa mennä yli 5sek
+
 	
 
 ### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
