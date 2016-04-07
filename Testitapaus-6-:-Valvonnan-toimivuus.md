@@ -6,7 +6,7 @@
 
 ### Testin kuvaus
 
-Tarkistetaan valvonnan, kameroiden ja muiden ominaisuuksien toimivuus.
+Tarkistetaan valvonnan kameroiden, ruokinta-palvelun ja muiden ominaisuuksien toimivuus.
 
 ### Testin tavoite
 * Tarkistetaan että valvonnan ominaisuudet (ruokinta,kamerat,käyttö vakaus) toimii hyvin ja moitteettomasti jokaisella käyttöjärjestelmällä.
