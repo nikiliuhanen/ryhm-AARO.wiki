@@ -17,7 +17,7 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 
 ## Käyttöliittymä/Mockup
 
-[Valvonta Mockup](https://ninjamock.com/Designer/Workplace/2891845/Page1)
+* [Valvonta Mockup](https://ninjamock.com/Designer/Workplace/2891845/Page1)
 
 ## Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
