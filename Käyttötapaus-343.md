@@ -5,8 +5,6 @@ Yleiskuvaus	Videopuhelu-palvelun käyttäminen
 
 ![](https://www.lucidchart.com/publicSegments/view/a213de9f-d78f-41a7-8806-22ff50719de7/image.jpeg)
 
-Alkuperäinen lähde: wikipedia.org
-
 ###Laatija	Kirjataan laatijan nimi.
 
   * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
