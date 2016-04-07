@@ -18,6 +18,7 @@ Rooli 1: Pääkäyttäjä. Kaikki oikeudet
 
 * Käyttäjän pitää olla kirjautunut sisään PetCapsuleen omilla tunnuksillaa
 * Käyttäjä on käynnistänyt Valvonta ominaisuuden
+* Käyttäjällä pitää olla toimiva nettiyhteys
 
 ## Käyttötapauksen Kuvas
 
