@@ -1,11 +1,11 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## KÄYTTÖTAPAUS: KÄYTTÖÖNOTTO
 
 Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
 Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)
 
 Alkuperäinen lähde: wikipedia.org
 
