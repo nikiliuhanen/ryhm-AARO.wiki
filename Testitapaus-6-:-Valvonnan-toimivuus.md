@@ -13,7 +13,8 @@ Tarkistetaan valvonnan kameroiden, ruokinta-palvelun ja muiden ominaisuuksien to
 
 ### Linkit
 
-* [Käyttöönotto](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-2-:-Valvonta)
+* [Käyttöönotto] (https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-2-:-Valvonta)
+
 ### Alkutilanne (Pre-state): 
 Avataan sovellus, siirrytään valvonta ominaisuuteen.
 
