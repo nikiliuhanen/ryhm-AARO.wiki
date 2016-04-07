@@ -42,8 +42,8 @@ Suoritus keskeytyy, ellei helpdeskin tuki kykyene ratkaisemaan ongelmaa.
 Lopputus on käyttäjälle luotu ID, joka on onnistuneesti tallennettu tietokantaan. Käyttäjän sähköpostiin ilmestyy vahvistus rekisteröimisen onnistumisesta tai tietojen päivityksestä
 
 Muut vaatimukset 
-v1 Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2 HelpDesk palvelee CET 0900-1700
+* v1 Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
+* v2 HelpDesk palvelee CET 0900-1700
 
 ### Käyttötiheys	
 
