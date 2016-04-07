@@ -25,7 +25,8 @@ Rooli 1: Pääkäyttäjä. Kaikki oikeudet
 
 ![User Case](https://www.lucidchart.com/publicSegments/view/70dccc1c-e650-4150-bff9-51dfc8325adf/image.jpeg)
 
-### Lemmikin paikantaminen: Lemmikin paikantaminen ominaisuudella voit helposti löytää eläimesi olinsijainnin talostasi ja kameroilla valvomaan sen toimintaa.
+### Lemmikin paikantaminen: 
+Lemmikin paikantaminen ominaisuudella voit helposti löytää eläimesi olinsijainnin talostasi ja kameroilla valvomaan sen toimintaa.
 ### 
 
 
