@@ -45,6 +45,8 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 
 ## Testitapaukset
 
+[Testitapaus 1: Käyttöönotto](https://github.com/nikiliuhanen/ryhm-AARO/wiki/Testitapaus-1-:-Sovelluksen-k%C3%A4ynnistys)
+
 ## Status/Aikataulu/Roadmap
 
 | Status | |
