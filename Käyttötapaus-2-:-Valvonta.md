@@ -4,8 +4,9 @@
 
 Tämän käyttötapauksen tarkoitus on kartoittaa miten käyttäjä pystyy käyttämään valvonta palvelua PetCapsulessa ja miten se toimii.
 
-## Laatija Santtu Boman, Aaro Lyytinen, Nicolas Liuhanen
+## Laatija
 
+* Santtu Boman, Aaro Lyytinen, Nicolas Liuhanen
 * Päiväys: 7.4.2016
 * Valvonta-palvelun toiminnan varmistus
 
