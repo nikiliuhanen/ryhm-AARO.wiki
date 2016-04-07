@@ -15,6 +15,10 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 
 * [Simo Selin User Story](https://www.lucidchart.com/publicSegments/view/bb3fb383-641f-426a-86e1-3fcd3ef960c0/image.jpeg)
 
+## Käyttöliittymä/Mockup
+
+[Valvonta Mockup](https://ninjamock.com/Designer/Workplace/2891845/Page1)
+
 ## Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjä pystyy vaihtamaan kameroiden näkymää ja tarkistamaan lemmikkinsä kunnon helposti.
