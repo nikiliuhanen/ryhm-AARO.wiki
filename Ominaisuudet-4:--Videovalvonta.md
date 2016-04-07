@@ -9,11 +9,11 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 
 ## Käyttötapaukset (Use Case)
 
-* [Simo Selin Use Case](https://www.lucidchart.com/publicSegments/view/f5434c25-43a6-4698-822e-e8f76485a37b/image.jpeg)
+ ![Use Case](https://www.lucidchart.com/publicSegments/view/f5434c25-43a6-4698-822e-e8f76485a37b/image.jpeg)
 
 ## Alustavat Käyttäjätarinat (User Storys)
 
-* ![User Story](https://www.lucidchart.com/publicSegments/view/bb3fb383-641f-426a-86e1-3fcd3ef960c0/image.jpeg)
+![User Story](https://www.lucidchart.com/publicSegments/view/bb3fb383-641f-426a-86e1-3fcd3ef960c0/image.jpeg)
 ## Käyttöliittymä/Mockup
 
 * [Valvonta Mockup](https://ninjamock.com/Designer/Workplace/2891845/Page1)
