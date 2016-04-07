@@ -4,8 +4,9 @@
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
+Petcapsulessa tulee lisälaitteena laser-leikitin. PetCapsule sovelluksessa on ominaisuus jolla voi leikittää lemmikkiä laserin avulla. Laser liikkuu randomisti muutaman minuutin ajan sovelluksessa Laser nappia painamalla.
 
-Asennetaan PetCapsuleen "pieni tykki" joka ampuu hiiren (kissalle) joka on narun päässä. Videopuhelu-sovelluksessa on napit jolla voi ampua hiiren liikkeelle , ja kelata sen takaisin. Sitä voisi myös mahdollisesti suunnata eri kohtaan.
+
 
 ### Käyttötapaukset (Use Cases)
 
