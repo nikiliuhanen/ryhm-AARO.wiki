@@ -11,7 +11,7 @@ Sovelluksen käyttöön otto ja rekistöröityminen. Pääkäyttäjä on ostanut
 
 * [User case 1 ](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1)  
 * [User case 2 ](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1.2-%28help-desk%29)
-* [User case 3 ](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+* [User case 3 ](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1.2-%28Kotiasennus%29)
 
 
 ### Alustavat käyttäjätarinat (User Storys)  
