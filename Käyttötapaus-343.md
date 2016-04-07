@@ -36,8 +36,7 @@ Yleiskuvaus	Videopuhelu-palvelun käyttäminen
  * 5 Käyttäjä sulkee Videopuhelun sovelluksesta
 
 ### Poikkeukset
-   * A1
-A1 antaa käyttäjälle tiedon mikäli Videopuhelun yhdistämisessä on ongelma.
+   * A1 antaa käyttäjälle tiedon mikäli Videopuhelun yhdistämisessä on ongelma.
 		
 ### Lopputulos	
 Lopputuloksena on onnistunut yhteys lemmikkiin ja sen interaktivoiminen videopuhelun kautta.
