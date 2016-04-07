@@ -58,6 +58,23 @@ Tahot joiden kanssa yrityksemme on tekemisissä, rahoittajista tuottajiin.
 ## Martta Åhlgren 
 [Martan Use Case](https://www.lucidchart.com/publicSegments/view/17253f6d-6057-4d46-b173-dcb9120461c8/image.jpeg)  
 [Martan asiakasprofiiliin] (https://www.lucidchart.com/publicSegments/view/86095791-a48d-4a0f-b4bd-38e1b08e4056/image.jpeg)  
+  
+## Palvelun osa-aluejako (Service Domain areas)
+
+Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+
+Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+
+  * Työpöytäversio (Windows/Linux)
+  * Mobiiliversio (IOS, Android, Lumia)  
+
+ohjelmiston osa-alueita:
+
+  * Hallintapaneeli 
+  * Tietokanta-palvelut 
+  * Käyttöliittymät 
+  * Autentikointi 
+  * Laskutus 
 
 
   
