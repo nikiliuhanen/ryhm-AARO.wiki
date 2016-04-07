@@ -5,9 +5,8 @@ Yleiskuvaus	Videopuhelu-palvelun käyttäminen
 
 ![](https://www.lucidchart.com/publicSegments/view/a213de9f-d78f-41a7-8806-22ff50719de7/image.jpeg)
 
-###Laatija	Niki Liuhanen
-
-
+###Laatija	
+  * Niki Liuhanen
   * 7.4.2016 / 1.0 
   * Videopuhelun käyttöprosessi
   
