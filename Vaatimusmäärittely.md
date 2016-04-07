@@ -16,7 +16,7 @@ Kertoa PetCapsulen toimintamalli mahdollisista käyttäjistä ja profiloida heit
 
 Sisällysluettelo ?
 
-### Lyhyt palvelukuvaus
+## Lyhyt palvelukuvaus
 
   * Tarkoituksen on luoda PetCapsule tuote, jonka voi jättää kotieläimen viihdyttämiseksi kotiin kun itse ei ole paikalla. Laitteeseen sisältyy:
   * Videopuheluominaisuus
