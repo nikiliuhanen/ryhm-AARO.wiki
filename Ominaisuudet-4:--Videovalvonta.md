@@ -9,11 +9,12 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 
 ## Käyttötapaukset (Use Case)
 
- ![Use Case](https://www.lucidchart.com/publicSegments/view/f78dbff6-c277-472a-a5f1-964ff5890080/image.jpeg)
+ [Use Case](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-2-:-Valvonta)
 
 ## Alustavat Käyttäjätarinat (User Storys)
 
-![User Story](https://www.lucidchart.com/publicSegments/view/f789fe1a-fb11-4002-a9a1-afb099a569d8/image.jpeg)
+* Käyttäjänä haluan, että voin matkoiltani hallita lemmikkini huolenpitoa helposti ja vaivattomasti. Sekä varmistaa, että se on turvassa omassa kodissaan.
+
 ## Käyttöliittymä/Mockup
 
 * [Valvonta Mockup](https://ninjamock.com/Designer/Workplace/2891845/Page1)
