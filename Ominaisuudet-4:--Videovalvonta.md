@@ -13,7 +13,7 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 
 ## Alustavat Käyttäjätarinat (User Storys)
 
-![User Story](https://www.lucidchart.com/publicSegments/view/bb3fb383-641f-426a-86e1-3fcd3ef960c0/image.jpeg)
+![User Story](https://www.lucidchart.com/publicSegments/view/f789fe1a-fb11-4002-a9a1-afb099a569d8/image.jpeg)
 ## Käyttöliittymä/Mockup
 
 * [Valvonta Mockup](https://ninjamock.com/Designer/Workplace/2891845/Page1)
