@@ -45,3 +45,4 @@ Käyttäjä pääsee käyttämään Valvonta-palvelun ominaisuuksia ja huolehtim
 
 ## Käyttötiheys
 
+Noin 50 kertaa/päivässä suoritetaan.
