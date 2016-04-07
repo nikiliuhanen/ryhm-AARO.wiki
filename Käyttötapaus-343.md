@@ -3,7 +3,7 @@
 Yleiskuvaus	Videopuhelu-palvelun käyttäminen 
 ## Kuva
 
-![](https://www.lucidchart.com/publicSegments/view/17253f6d-6057-4d46-b173-dcb9120461c8/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/a213de9f-d78f-41a7-8806-22ff50719de7/image.jpeg)
 
 Alkuperäinen lähde: wikipedia.org
 
