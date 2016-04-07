@@ -25,7 +25,6 @@ Asiakkaan pitää aktivoida videopuhelu-ominaisuus palvelussa. Tätä varten asi
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
-*
 * Käyttäjä pystyy käynnistämään videopuhelu-yhteyden omaan lemmikkiinsä,
   kun on kirjautunut omilla tunnuksilla sovellukseen. [Käyttöönotto](https://github.com/nikiliuhanen/ryhm-AARO/wiki/Ominaisuus-1-:-K%C3%A4ytt%C3%B6%C3%B6notto)
 * Käyttäjä näkee jatkuvasti ruudulla videopuhelu kuvaa.
