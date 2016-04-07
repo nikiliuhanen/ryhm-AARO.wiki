@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Videopuhelu-palvelun käyttöönotto sovelluksessa, Videopuhelun soittaminen.
+Videopuhelu-palvelun käyttöönotto sovelluksessa, Videopuhelun soittaminen. Videopuhelun ominaisuuksien käyttö.
 Asiakkaan pitää aktivoida videopuhelu-ominaisuus palvelussa. Tätä varten asiakas on luonut käyttäjän [Palvelun käyttöönotossa] (https://github.com/nikiliuhanen/ryhm-AARO/wiki/Ominaisuus-1-:-K%C3%A4ytt%C3%B6%C3%B6notto)
 ### Käyttötapaukset (Use Cases)
 
@@ -22,16 +22,35 @@ Asiakkaan pitää aktivoida videopuhelu-ominaisuus palvelussa. Tätä varten asi
 ![asd](http://imgur.com/Sjbuukc)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+*
+* Käyttäjä pystyy käynnistämään videopuhelu-yhteyden omaan lemmikkiinsä,
+  kun on kirjautunut omilla tunnuksilla sovellukseen. [Käyttöönotto](https://github.com/nikiliuhanen/ryhm-AARO/wiki/Ominaisuus-1-:-K%C3%A4ytt%C3%B6%C3%B6notto)
+* Käyttäjä näkee jatkuvasti ruudulla videopuhelu kuvaa.
+* Käyttäjä voi leikittää lemmikkiiän videopuhelun aktivoi laser toiminnolla.
+* Kuvan kirkkautta voi säätäää.
+* Äänenvoimakkuutta voi säätää.
+* Käyttäjä voi napata videopuhelusta kuvakaappauksia.
+* Käyttäjä voi tilata lemmikilleen lisää ruokaa
+* Kuvan voi laittaa fullscreen-modeen.
 
-* Käyttäjä näkee jatkuvasti ruudulla videopuhelu kuvaa
 
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+* Videopuhelun yhteyden muodostamisessa saa mennä korkeintaan 15s. 
+Sen jälkeen aikakatko ja kerrotaan käyttäjälle että "yhteyttä ei voitu muodostaa.
+ Haluatko kokeilla uudelleen?"
+* Ruoka-tilauksen saapumisesta ilmoitus käyttäjälle
+* Ilmoitus käyttäjälle liiketunnistimen avulla,
+ kun lemmikki on muutaman tunnin nukkumisen jälkeen herännyt ja liikkuu.
 
-* Palvelimen yhteys muodostettu  < 10 s
+
 
 ### Ominaisuuteen liittyvät rajaukset
+* Vaatii kirjautumisen sovellukseen omilla tunnuksilla.
+* Videopuhelu vaatii vakaan nettiyhteyden.
+* Yhteyden katketessa ilmoitetaan yhteyden katkeamisen syy käyttäjälle.
+* Ruokaa ei voi tilata kuin kuuden tunnin välein.
 
 
 
