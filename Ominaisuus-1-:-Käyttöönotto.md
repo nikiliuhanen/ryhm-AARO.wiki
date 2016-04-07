@@ -9,9 +9,9 @@ Sovelluksen käyttöön otto ja rekistöröityminen. Pääkäyttäjä on ostanut
 
 ### Käyttötapaukset (Use Cases)
 
-* [User case 1 "Itsenäinen käyttöönotto"](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1)  
-* [User case 1 "HelpDesk asennus"](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1.2-%28help-desk%29)
-* [User case 1 "Asennus kotipalveluna"](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+* [User case 1 ](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1)  
+* [User case 2 ](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1.2-%28help-desk%29)
+* [User case 3 ](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1)
 
 
 ### Alustavat käyttäjätarinat (User Storys)  
