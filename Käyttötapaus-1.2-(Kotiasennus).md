@@ -15,7 +15,8 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
   * rooli 1: Pääkäyttäjä kaikki oikeudet
-  * rooli 2: Helpdesk kirjoitus oikeudet
+  * rooli 2: Helpdesk kirjoitus ja luku oikeudet
+  * rooli 3: Asentaja kirjoitus ja luku oikeudet
 
 
 ### Esitiedot/ehdot	
