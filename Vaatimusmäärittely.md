@@ -8,13 +8,18 @@ Dokumentin versionumero 0.1
 **Aaro Lyytinen**  
 **Santtu Boman**  
 
+## Sisältö
+
+* Johdatus
+* Palvelukuvaus
+* Tilaaja/Toimittaja
+* Sidosryhmät
+* Asiakasprofiilit
+* Palvelun osa-aluejako
+
 ### Johdatus
 
 Kertoa PetCapsulen toimintamalli mahdollisista käyttäjistä ja profiloida heitä. 
-
-## Sisältö
-
-Sisällysluettelo ?
 
 ## Lyhyt palvelukuvaus
 
