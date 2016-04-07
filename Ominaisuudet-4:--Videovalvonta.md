@@ -10,6 +10,7 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 ## Käyttötapaukset (Use Case)
 
  [Use Case 1](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-2-:-Valvonta)
+
  [Use Case 2](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-2.2-:-HelpDesk)
 ## Alustavat Käyttäjätarinat (User Storys)
 
