@@ -28,10 +28,10 @@ Rooli 1: Pääkäyttäjä. Kaikki oikeudet
 ### Lemmikin paikantaminen ja painon seuranta: 
 Lemmikin paikantaminen ominaisuudella voit helposti löytää eläimesi olinsijainnin talostasi ja valvoa esim. sen painoa ja tarvittaessa valvoa sitä kameroilla.
 
-### Valvonta-palvelun osto
+### Valvonta-palvelun osto:
 Täällä voit ostaa helposti valvonta-palvelu lisäominaisuuden omaan PetCapsuleesi.
 
-### Ongelma tilanteet
+### Ongelma tilanteet:
 Jos ongelma tilanteita ilmentyy PetCapsulen käytössä, niin ota yhteyttä sähköpostitse PetCapsule@Petheaven.com tai puhelimitse: 040404506
 
 
