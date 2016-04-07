@@ -19,6 +19,8 @@ Asiakkaan pitää aktivoida videopuhelu-ominaisuus palvelussa. Tätä varten asi
 
 * [Käyttöliittymä](https://ninjamock.com/s/V1J4S)
 
+* [Screenshot] (http://imgur.com/Sjbuukc)
+
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjä näkee jatkuvasti ruudulla videopuhelu kuvaa
