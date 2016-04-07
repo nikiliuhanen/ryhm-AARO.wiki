@@ -24,23 +24,23 @@ Sisällysluettelo ?
   * Ruokintalaite
 
 ### Sidosryhmät (Stakeholders)
-
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
+Tahot joiden kanssa yrityksemme on tekemisissä, rahoittajista tuottajiin.
 
 Sidosryhmät (esimerkkejä)
 
-* [Linkki sidosryhmän omaan sivuun]()
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
+    Sisäisiä sidosryhmiä:  
+      *  Toimitusjohtaja: Santtu Boman  
+      *  Omistajat: Aaro Lyytinen, Niki Liuhanen  
+      *  Työntekijät: Markku Mesilaastari, Jyrki Sukula ja Jussi "69 eyes" Rumpumuisti.  
 
+    Ulkopuolisia sidosryhmiä:  
+       * asiakkaat : Lemmikkikauppa mustinmuona ry/ky/ab  
+       * kilpailijat : PetSnapsule   
+       * yhteistyökumppanit : Lemmikkikauppa mustinmuona ry/ky/ab, Urheiluseura koira, Agilityseura kissa.
+       * rahoittajat : Nordea Capital for Svennes  
+       * tavarantoimittajat : Westelin tehdas, Turkki(tehdas). Lindorf consulting (markkinointi). Finn Ab (Maahantuonti)   
+       * viranomaiset : CCCP, elektronisten osien hyväksyjä.
+       
   
 # **Asiakasprofiilit (Customer Profiles)**
 * Asiakas 1, Jarmo Martikainen, 29, IT-insinööri, Jyväskylä, kotosin Pohjois-Savosta.
