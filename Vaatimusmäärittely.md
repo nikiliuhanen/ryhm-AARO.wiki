@@ -12,6 +12,17 @@ Dokumentin versionumero 0.1
 
 Kertoa PetCapsulen toimintamalli mahdollisista käyttäjistä ja profiloida heitä. 
 
+## Sisältö
+
+Sisällysluettelo ?
+
+### Lyhyt palvelukuvaus
+
+  * Tarkoituksen on luoda PetCapsule tuote, jonka voi jättää kotieläimen viihdyttämiseksi kotiin kun itse ei ole paikalla. Laitteeseen sisältyy:
+  * Videopuheluominaisuus
+  * Leikittäminen videopuhelun avulla
+  * Ruokintalaite
+  
 # **Asiakasprofiilit (Customer Profiles)**
 * Asiakas 1, Jarmo Martikainen, 29, IT-insinööri, Jyväskylä, kotosin Pohjois-Savosta.
 * Asiakas 2, Simo Selin, 81, Eläkeläinen, Thaimaa, kotoisin Hervannasta.
