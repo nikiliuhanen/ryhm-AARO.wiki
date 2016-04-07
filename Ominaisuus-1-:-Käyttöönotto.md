@@ -18,6 +18,9 @@ Sovelluksen käyttöön otto ja rekistöröityminen. Pääkäyttäjä on ostanut
 
 * "Asiakkaana, Haluan käyttöönoton olevan helppoa koska aika on rahaa".
 * "Käyttäjänä arvostan toimivuutta usean laitteen kesken".
+* "Ympäristöhippinä arvostan, että laskutus voidaan liittää samaan kuin matkapuhelinoperaattorillani"
+* "Vikatilanteissa haluan, että tekninen tuli pääsee laitteeseeni käsiksi, näin palvelu nopeutuu"
+* "Ohjelmoijana ymmärrän, että tuote on valmis kun ymmärrän ettei se ole valmis koskaan"
 
 ### Käyttöliittymänäkymä/mock
 
