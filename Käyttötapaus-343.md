@@ -37,10 +37,13 @@ Yleiskuvaus	Videopuhelu-palvelun käyttäminen
 
 ### Poikkeukset
    * A1
-A1 antaa käyttäjälle tiedon mikäli Videopuhelun yhdistämisessä on ongelma. A2 kertoo virheen käyttäjälle ilmoittamalla siitä sovelluksessa.
+A1 antaa käyttäjälle tiedon mikäli Videopuhelun yhdistämisessä on ongelma.
 		
 ### Lopputulos	
-
+Lopputuloksena on onnistunut yhteys lemmikkiin ja sen interaktivoiminen videopuhelun kautta.
+Vaatimukset:
+v1: Videopuhelun muodostamisessa ei saa kestää yli 15sek. 
+v2: 
 Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
 Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
 Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
