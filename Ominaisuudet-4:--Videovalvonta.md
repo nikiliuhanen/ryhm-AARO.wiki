@@ -9,7 +9,7 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 
 ## Käyttötapaukset (Use Case)
 
- ![Use Case](https://www.lucidchart.com/publicSegments/view/f5434c25-43a6-4698-822e-e8f76485a37b/image.jpeg)
+ ![Use Case](https://www.lucidchart.com/publicSegments/view/f78dbff6-c277-472a-a5f1-964ff5890080/image.jpeg)
 
 ## Alustavat Käyttäjätarinat (User Storys)
 
