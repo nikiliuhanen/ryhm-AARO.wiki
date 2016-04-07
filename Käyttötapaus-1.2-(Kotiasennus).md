@@ -42,9 +42,9 @@ Laite on viallinen.
 Lopputus on käyttäjälle luotu ID, joka on onnistuneesti tallennettu tietokantaan. Käyttäjän sähköpostiin ilmestyy vahvistus rekisteröimisen onnistumisesta tai tietojen päivityksestä
 
 Muut vaatimukset 
-v1 Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2 HelpDesk palvelee CET 0900-1700
-v3 Asennuspalvelu palvelee CET 0800-1500
+* v1 Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
+* v2 HelpDesk palvelee CET 0900-1700
+* v3 Asennuspalvelu palvelee CET 0800-1500
 
 ### Käyttötiheys	
 
