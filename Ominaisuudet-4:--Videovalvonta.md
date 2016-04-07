@@ -13,7 +13,7 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 
 ## Alustavat Käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että voin matkoiltani hallita lemmikkini huolenpitoa helposti ja vaivattomasti. Sekä varmistaa, että se on turvassa omassa kodissaan.
+Käyttäjänä haluan, että voin matkoiltani hallita lemmikkini huolenpitoa helposti ja vaivattomasti. Sekä varmistaa, että se on turvassa omassa kodissaan.
 
 ## Käyttöliittymä/Mockup
 
