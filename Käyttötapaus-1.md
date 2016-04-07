@@ -6,9 +6,6 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 ## Kuva
 
 ![](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)
-
-Alkuperäinen lähde: wikipedia.org
-
 ###Laatija	Kirjataan laatijan nimi.
 
   * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
