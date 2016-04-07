@@ -55,7 +55,8 @@ Sen jälkeen aikakatko ja kerrotaan käyttäjälle että "yhteyttä ei voitu muo
 
 
 ### Testauksessa huomioitavaa:
-
+[Videopuhelun soittaminen](https://github.com/nikiliuhanen/ryhm-AARO/wiki/Testitapaus-5-:-Videopuhelun-soittaminen)
+[Sovelluksen käyttöönotto](https://github.com/nikiliuhanen/ryhm-AARO/wiki/Testitapaus-1-:-Sovelluksen-k%C3%A4ynnistys)
 
 
 
