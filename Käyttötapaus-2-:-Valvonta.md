@@ -1,5 +1,28 @@
 # Käyttötapaus 2 : Valvonta
 
+## Käyttötapauksen kuvaus
+
+Tämän käyttötapauksen tarkoitus on kartoittaa miten käyttäjä pystyy käyttämään valvonta palvelua PetCapsulessa ja miten se toimii.
+
+## Laatija Santtu Boman, Aaro Lyytinen, Nicolas Liuhanen
+
+* Päiväys: 7.4.2016
+* Valvonta-palvelun toiminnan varmistus
+
+## Käyttäjäroolit
+
+Rooli 1: Pääkäyttäjä. Kaikki oikeudet
+
+## Esitiedot/ehdot
+
+* Käyttäjän pitää olla kirjautunut sisään PetCapsuleen omilla tunnuksillaa
+* Käyttäjä on käynnistänyt Valvonta ominaisuuden
+
+## Käyttötapauksen Kuvas
+
+
 ![User Case](https://www.lucidchart.com/publicSegments/view/70dccc1c-e650-4150-bff9-51dfc8325adf/image.jpeg)
+
+
 
 ![User Story](https://www.lucidchart.com/publicSegments/view/ff439caf-e957-450c-9d28-8fa5cb26c4df/image.jpeg)
