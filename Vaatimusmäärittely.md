@@ -23,6 +23,18 @@ Sisällysluettelo ?
   * Leikittäminen videopuhelun avulla
   * Ruokintalaite
 
+### Tilaaja
+
+  * Lemmikkikauppa MustinMuona Oy, Arvi Lindahuus
+   * Valssikuja 4 B, 00100 Helsinki
+   * 555-111 2222  
+
+### Toimittaja
+
+  * Westel Corp Oy
+   * Schuldur 41 Ad 90250 Beverly Hills
+   * 555-Unbelivable
+
 ### Sidosryhmät (Stakeholders)
 
 Tahot joiden kanssa yrityksemme on tekemisissä, rahoittajista tuottajiin.
@@ -34,7 +46,7 @@ Sidosryhmät:
   * Työntekijät: Markku Mesilaastari, Jyrki Sukula ja Jussi "69 eyes" Rumpumuisti.
 
 ##Ulkopuolisia sidosryhmiä:   
-  * asiakkaat : Lemmikkikauppa mustinmuona ry/ky/ab  
+  * asiakkaat : Lemmikkikauppa MustinMuona  
   * kilpailijat : PetSnapsule
   * yhteistyökumppanit : Lemmikkikauppa mustinmuona ry/ky/ab,   Urheiluseura koira, Agilityseura kissa.
   * rahoittajat : 
