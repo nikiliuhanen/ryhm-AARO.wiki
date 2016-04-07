@@ -6,9 +6,9 @@
 
 ### Päivityshistoria
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 24.03.2016 - Nikiman - testitapaus luotu
+* versio 1.1 - 6.04.2016 - Niki - pohjaan tehty kosmeettisia muutoksia
+* versio 1.0 - 28.3.2016 - Niki - testitapaus hyväksytty
+* versio 0.1 - 24.03.2016 - Niki - testitapaus luotu
 
 ### Testin kuvaus
 
