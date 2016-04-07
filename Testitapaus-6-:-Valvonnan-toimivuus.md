@@ -1,8 +1,9 @@
-### Testitapaus ID  : TCID0002
+### Testitapaus ID  : TCID0006
 
   * Testitapauksen suunnittelija: Niki Liuhanen, Aaro Lyytinen ja Santtu Boman
   * Testitapauksen hyväksyjä: Niki Liuhanen, Aaro Lyytinen ja Santtu Boman
   * Luontipvm : 7.04.2016
+
 ### Testin kuvaus
 
 Tarkistetaan valvonnan, kameroiden ja muiden ominaisuuksien toimivuus.
