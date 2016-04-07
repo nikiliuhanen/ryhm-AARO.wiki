@@ -62,6 +62,8 @@ Sidosryhmät:
    * Lindorf consulting (markkinointi). 
    * Finn Ab (Maahantuonti)
   * viranomaiset : CCCP, elektronisten osien hyväksyjä.  
+
+[Sidosryhmäkartta](http://i.imgur.com/8JNqj1q.png)
  
        
   
