@@ -34,3 +34,19 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 * Mahdollinen pankkikortin liittäminen ruokaostoksia varten
 * Päivitys ilmoitukset joka päivityksen kohdalla
 * Päivitys ilmoitukset mahdollista ottaa pois käytöstä
+* Mahdollinen kasvojen/sormenjälki tunnistus
+
+## Ominaisuuteen liittyvät rajaukset
+
+* Salasanassa käytettävät vähintään yksi iso kirjain ja jokin erikoismerkki. Sen pitää olla myös väh. 8 merkkiä pitkä
+* Käyttäjän on luettava PetCapsule-valvonnan käyttöehdot ennen käyttöönottoa
+* Suositeltu käytettäväksi vain aikuisille tai aikuisenihmisen valvonnassa.
+* Vakaa nettiyhteys vaadittu valvontaa käytettäessä.
+
+## Testitapaukset
+
+## Status/Aikataulu/Roadmap
+
+| Status | |
+|:----:|:----:|
+| Hyväksytty/ Hylätty | - |
