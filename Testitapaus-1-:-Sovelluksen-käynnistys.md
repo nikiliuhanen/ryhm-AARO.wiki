@@ -23,7 +23,7 @@ Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi sovelluksen aukeam
 ### Linkit
 
   * Vaatimus: [REQID10202]() Asiakkaan sovelluksen käynnistys saa kestää normaalisti korkeintaan (5) sekuntia   
-  * Käyttötapaus: [UC00001]()
+  * Käyttötapaus: [UC00001](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1)
   * Ominaisuus: [KÄYTTÖÖNOTTO]()
 
 ### Alkutilanne (Pre-state): 
