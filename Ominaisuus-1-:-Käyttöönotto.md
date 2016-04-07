@@ -9,7 +9,7 @@ Sovelluksen käyttöön otto ja rekistöröityminen. Pääkäyttäjä on ostanut
 
 ### Käyttötapaukset (Use Cases)
 
-* [Jarmon Use case](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)  
+* [Jarmon Use case](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-1)  
 
 ### Alustavat käyttäjätarinat (User Storys)  
 
