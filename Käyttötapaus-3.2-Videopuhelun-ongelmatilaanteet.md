@@ -13,6 +13,7 @@ Yleiskuvaus	Videopuhelun ongelmatilanteet. toistuvien ongelmien jälkeen käytt�
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
   * rooli 1     Pääkäyttäjä           Käyttöoikeus
+  * rooli 2     Helpdesk          Kaikki oikeudet
   
 ### Esitiedot/ehdot	
  * Videopuhelun kanssa ongelmia 
