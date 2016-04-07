@@ -8,9 +8,9 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 ![](https://www.lucidchart.com/publicSegments/view/9c743566-6088-49ea-951f-b8366c0807d8/image.jpeg)
 ###Laatija	Kirjataan laatijan nimi.
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * Päiväys / Versio	07.04.2016 / 0.4
+  * Prosessi	UUCDES
+  * Käyttöönotto
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
