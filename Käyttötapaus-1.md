@@ -14,14 +14,11 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1: Pääkäyttäjä kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
-  * Käyttäjällä on PetCapsule laite sekä älypuhelin, johon on asennettu PetCapsule sovellus. Käyttäjällä on toimiva käytössä oleva sähköpostiosoite. Järjestelmän on oltava ensiasennus tilassa, kun käyttäjätapaus tehdään.
-   
+  * Käyttäjällä on PetCapsule laite sekä älypuhelin, johon on asennettu PetCapsule sovellus. Käyttäjällä on toimiva käytössä oleva sähköpostiosoite. Järjestelmän on oltava ensiasennus tilassa, kun käyttäjätapaus tehdään.   
 
 ### Käyttötapauksen kuvaus
 
@@ -44,12 +41,10 @@ Lopputus on käyttäjälle luotu ID, joka on onnistuneesti tallennettu tietokant
 
 Muut vaatimukset 
 v1 Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2 	
-v3	
 
 ### Käyttötiheys	
 
-Muutoksia tehdään n.300/päivässä
+Muutoksia tehdään max 4 päivässä
 
 ### Muuta  
 Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
