@@ -36,4 +36,14 @@ Jos ongelma tilanteita ilmentyy PetCapsulen käytössä, niin ota yhteyttä säh
 
 
 
-![User Story](https://www.lucidchart.com/publicSegments/view/ff439caf-e957-450c-9d28-8fa5cb26c4df/image.jpeg)
+## Poikkeukset
+
+Poikkeus 1: Järjestelmä ilmoittaa käyttäjälle jos nettiyhteys on liian hidas tai katki. Ohjelma lähettää tietoja järjestelmä valvojalle jotta ongelma voidaan ratkaista.
+
+
+## Lopputulos
+
+Käyttäjä pääsee käyttämään Valvonta-palvelun ominaisuuksia ja huolehtimaan lemmikistään
+
+## Käyttötiheys
+
