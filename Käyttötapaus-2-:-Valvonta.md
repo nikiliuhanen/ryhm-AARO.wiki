@@ -34,8 +34,6 @@ Täällä voit ostaa helposti valvonta-palvelu lisäominaisuuden omaan PetCapsul
 ### Ongelma tilanteet:
 Jos ongelma tilanteita ilmentyy PetCapsulen käytössä, niin ota yhteyttä sähköpostitse PetCapsule@Petheaven.com tai puhelimitse: 040404506
 
-
-
 ## Poikkeukset
 
 Poikkeus 1: Järjestelmä ilmoittaa käyttäjälle jos nettiyhteys on liian hidas tai katki. Ohjelma lähettää tietoja järjestelmä valvojalle jotta ongelma voidaan ratkaista.
