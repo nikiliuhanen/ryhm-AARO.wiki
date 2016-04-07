@@ -12,11 +12,8 @@ Yleiskuvaus	Videopuhelu-palvelun käyttäminen
   
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
-
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
-
+  * rooli 1     Pääkäyttäjä           Käyttöoikeus
+  
 ### Esitiedot/ehdot	
  * Käyttäjällä pitää olla PetCapsule sovellus asennettuna puhelimeen/tietokoneella/tabletille
  * Täytyy olla rekisteröitynyt PetCapsuleen
