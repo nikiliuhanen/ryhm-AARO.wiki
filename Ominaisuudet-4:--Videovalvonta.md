@@ -12,6 +12,8 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
  [Use Case 1](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-2-:-Valvonta)
 
  [Use Case 2](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-2.2-:-HelpDesk)
+
+[Use Case 3](https://github.com/nikiliuhanen/ryhm-AARO/wiki/K%C3%A4ytt%C3%B6tapaus-2.3-:-Palvelun-osto)
 ## Alustavat Käyttäjätarinat (User Storys)
 
 Käyttäjänä haluan, että voin matkoiltani hallita lemmikkini huolenpitoa helposti ja vaivattomasti. Sekä varmistaa, että se on turvassa omassa kodissaan.
