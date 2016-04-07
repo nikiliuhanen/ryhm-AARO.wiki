@@ -38,12 +38,12 @@ Sidosryhmät:
   * kilpailijat : PetSnapsule
   * yhteistyökumppanit : Lemmikkikauppa mustinmuona ry/ky/ab,   Urheiluseura koira, Agilityseura kissa.
   * rahoittajat : 
-     *Nordea Capital for Svennes
-     *Riku Rikas (Yksityinen)
+   *Nordea Capital for Svennes
+   *Riku Rikas (Yksityinen)
   * tavarantoimittajat : 
-     *Westelin tehdas, Turkki(tehdas). 
-     *Lindorf consulting (markkinointi). 
-     *Finn Ab (Maahantuonti)
+   *Westelin tehdas, Turkki(tehdas). 
+   *Lindorf consulting (markkinointi). 
+   *Finn Ab (Maahantuonti)
   * viranomaiset : CCCP, elektronisten osien hyväksyjä.  
  
        
