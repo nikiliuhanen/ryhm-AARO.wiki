@@ -9,9 +9,11 @@ Videopuhelun soittaminen sovelluksen avulla
 
 ### Käyttötapaukset (Use Cases)
 
-* [User Case 1](https://www.lucidchart.com/publicSegments/view/17253f6d-6057-4d46-b173-dcb9120461c8/image.jpeg)  
+* [Martan Use case](https://www.lucidchart.com/publicSegments/view/17253f6d-6057-4d46-b173-dcb9120461c8/image.jpeg)  
 
 ### Alustavat käyttäjätarinat (User Storys)
+
+* [Martan User story] (https://www.lucidchart.com/publicSegments/view/86095791-a48d-4a0f-b4bd-38e1b08e4056/image.jpeg)
 
 ### Käyttöliittymänäkymä/mock
 
