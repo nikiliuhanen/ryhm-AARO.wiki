@@ -28,16 +28,16 @@ Tahot joiden kanssa yrityksemme on tekemisissä, rahoittajista tuottajiin.
 
 ## Sidosryhmät:
     Sisäisiä sidosryhmiä:
-     *  Toimitusjohtaja: Santtu Boman
-     *  Omistajat: Aaro Lyytinen, Niki Liuhanen
-     *  Työntekijät: Markku Mesilaastari, Jyrki Sukula ja Jussi "69 eyes" Rumpumuisti.
+      Toimitusjohtaja: Santtu Boman
+      Omistajat: Aaro Lyytinen, Niki Liuhanen
+      Työntekijät: Markku Mesilaastari, Jyrki Sukula ja Jussi "69 eyes" Rumpumuisti.
 
     Ulkopuolisia sidosryhmiä:   
-       * asiakkaat : Lemmikkikauppa mustinmuona ry/ky/ab    
-       * kilpailijat : PetSnapsule     
-       * yhteistyökumppanit : Lemmikkikauppa mustinmuona ry/ky/ab,   Urheiluseura koira, Agilityseura kissa.
-       * rahoittajat : Nordea Capital for Svennes    
-       * tavarantoimittajat : Westelin tehdas, Turkki(tehdas).   Lindorf consulting (markkinointi). Finn Ab (Maahantuonti)     
+       asiakkaat : Lemmikkikauppa mustinmuona ry/ky/ab    
+       kilpailijat : PetSnapsule     
+       yhteistyökumppanit : Lemmikkikauppa mustinmuona ry/ky/ab,   Urheiluseura koira, Agilityseura kissa.
+       rahoittajat : Nordea Capital for Svennes    
+       tavarantoimittajat : Westelin tehdas, Turkki(tehdas).   Lindorf consulting (markkinointi). Finn Ab (Maahantuonti)     
        * viranomaiset : CCCP, elektronisten osien hyväksyjä.  
        
   
