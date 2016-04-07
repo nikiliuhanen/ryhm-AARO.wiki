@@ -14,3 +14,14 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 ## Alustavat Käyttäjätarinat (User Storys)
 
 * [Simo Selin User Story](https://www.lucidchart.com/publicSegments/view/bb3fb383-641f-426a-86e1-3fcd3ef960c0/image.jpeg)
+
+## Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Käyttäjä pystyy vaihtamaan kameroiden näkymää ja tarkistamaan lemmikkinsä kunnon helposti.
+* Vaatii sisään kirjautumisen käyttäjältä
+* Mahdollinen automaattinen sisään kirjautuminen jatkossa
+* Käyttäjä pystyy helposti ruokkimaan lemmikkiään ohjelman kautta
+* Tarvittaessa pystyy kutsumaan eläinlääkärin paikalle jos lemmikille tapahtuu jotain
+* Tarvitsee laitteen joka on yhteensopiva PetCapsulen kanssa
+* Asentaminen eri laitteille samanlainen
+* Salasana on mahdollista tilata uudestaan, tilin luonnissa käytettyyn sähköpostiin
