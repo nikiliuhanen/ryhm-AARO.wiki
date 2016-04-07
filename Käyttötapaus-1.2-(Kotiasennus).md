@@ -1,4 +1,4 @@
-## KÄYTTÖTAPAUS: KÄYTTÖÖNOTTO
+## KÄYTTÖTAPAUS: KÄYTTÖÖNOTTO KOTIASENNUS
 
 Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
 Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
@@ -25,8 +25,8 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 ### Käyttötapauksen kuvaus
 
   * 1	Käyttäjä ei onnistu ottamaan PetCapsulea käyttöön
-  * 2	Käyttäjä ottaa yhteyden HelpDesk-tukeen.
-  * 3	HelpDesk ohjaa käyttäjää asentamaan sovelluksen, luomaan ID:n ja yhdistämään PetCapsulen
+  * 2	HelpDesk ei onnistu saamaan laitetta toimimaan
+  * 3	HelpDesk sopii ajan käyttäjän kanssa, jotka tulee asentamaan
   * 4   Järjestelmä ilmoittaa käyttäjälle asennuksen onnistumisesta
   * 5   Laite on valmis käytettäväksi
 
@@ -34,8 +34,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
  
    * P1	
 
-Rekisteröinti ei onnistu, HelpDesk ei saa luotua ID:tä tai PetCapsule laitteessa ilmenee vika.
-Suoritus keskeytyy, ellei helpdeskin tuki kykyene ratkaisemaan ongelmaa.
+Laite on viallinen.
 	
 ### Lopputulos	
 
@@ -44,10 +43,11 @@ Lopputus on käyttäjälle luotu ID, joka on onnistuneesti tallennettu tietokant
 Muut vaatimukset 
 v1 Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
 v2 HelpDesk palvelee CET 0900-1700
+v3 Asennuspalvelu palvelee CET 0800-1500
 
 ### Käyttötiheys	
 
-Tapauksia tehdään n.200 päivässä
+Tapauksia tehdään n.1 päivässä
 
 ### Muuta  
-PetCapsuleen voidaan koodata puhelimen ylitse toimiva äänikoodisto, jolla HelpDesk voi nopeasti saada vikakoodit.
+Asennusajat sovittan noin 4 päivän päähän soittamisesta HelpDeskiin. Tällöin asennuspalvelun logistiikka saadaan paremmin toimimaan ja yhteistyö paranee
