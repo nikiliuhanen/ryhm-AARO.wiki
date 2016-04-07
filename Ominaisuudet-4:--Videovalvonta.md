@@ -25,3 +25,12 @@ Lemmikin turvaaminen ja ruokinnan varmistaminen kaukaa käsin. Käyttäjä voi �
 * Tarvitsee laitteen joka on yhteensopiva PetCapsulen kanssa
 * Asentaminen eri laitteille samanlainen
 * Salasana on mahdollista tilata uudestaan, tilin luonnissa käytettyyn sähköpostiin
+
+## Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
+
+* Mikrofonin asentaminen talouteen
+* Kameroiden sulkeminen tarvittaessa
+* Kameroiden kirkkauden säätäminen asetuksista
+* Mahdollinen pankkikortin liittäminen ruokaostoksia varten
+* Päivitys ilmoitukset joka päivityksen kohdalla
+* Päivitys ilmoitukset mahdollista ottaa pois käytöstä
