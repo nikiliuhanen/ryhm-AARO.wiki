@@ -23,7 +23,6 @@ Asiakkaan pitää aktivoida videopuhelu-ominaisuus palvelussa. Tätä varten asi
 
 * [Käyttöliittymä](https://ninjamock.com/s/V1J4S)
 
-![asd](http://imgur.com/Sjbuukc)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 *
